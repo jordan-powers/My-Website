@@ -26,11 +26,14 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: "http://jordanpowers.link" # the base hostname & protocol for your site, e.g. http://example.com
 # twitter_username: jekyllrb
 github_username: jordan-powers
+#linkedin_username: jordanjulianpowers
 
 # Build settings
 theme: minima
 plugins:
   - jekyll-feed
+sass:
+  quiet_deps: true
 
 # Exclude from processing.
 # The following items will not be processed, by default.

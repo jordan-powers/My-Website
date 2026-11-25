@@ -20,13 +20,13 @@ elif [ "$1" == "build" ]; then
     docker run -it --rm \
         --mount type=bind,src=${PWD},dst=/srv/jekyll \
         jekyll/jekyll \
-        jekyll build
+        sh -c "bundle install && bundle exec jekyll build"
 elif [ "$1" == "serve" ]; then
     docker run -it --rm \
         --mount type=bind,src=${PWD},dst=/srv/jekyll \
         --publish 4000:4000 \
         jekyll/jekyll \
-        jekyll serve
+        sh -c "bundle install && bundle exec jekyll serve --host 0.0.0.0"
 elif [ "$1" == "bundle" ]; then
     docker run -it --rm \
         --mount type=bind,src=${PWD},dst=/srv/jekyll \
